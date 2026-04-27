@@ -2,25 +2,31 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     
-    <!-- SEO Meta Tags -->
     <title>عبد الرحمن عادل القاسم | خدمات التسجيل العيني للعقار</title>
-    <meta name="description" content="نقدم لكم خدمات التسجيل العيني المعتمدة لضمان حفظ حقوقكم العقارية بكل موثوقية. نقل ملكية، تعديل بيانات، وإدارة الحقوق والالتزامات.">
-    <meta name="keywords" content="تسجيل عيني, عقارات, نقل ملكية, عبد الرحمن عادل القاسم, توثيق عقاري, خدمات عقارية">
+    <meta name="description" content="نقدم لكم خدمات التسجيل العيني المعتمدة لضمان حفظ حقوقكم العقارية بكل موثوقية.">
+    <meta name="keywords" content="تسجيل عيني, عقارات, نقل ملكية, عبد الرحمن عادل القاسم">
     
-    <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://shadowdesigne.github.io/Abdulrahman-Adel-Al-Qasim/">
     <meta property="og:title" content="عبد الرحمن عادل القاسم | خدمات التسجيل العيني للعقار">
-    <meta property="og:description" content="ضمان حفظ حقوقكم العقارية بكل موثوقية من خلال خدمات التسجيل العيني المعتمدة.">
-    <meta property="og:image" content="og-image.jpg">
+    <meta property="og:description" content="نقدم لكم خدمات التسجيل العيني المعتمدة لضمان حفظ حقوقكم العقارية بكل موثوقية.">
+    <meta property="og:image" content="https://shadowdesigne.github.io/Abdulrahman-Adel-Al-Qasim/og-image.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="عبد الرحمن عادل القاسم | خدمات التسجيل العيني للعقار">
+    <meta property="twitter:image" content="https://shadowdesigne.github.io/Abdulrahman-Adel-Al-Qasim/og-image.jpg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- AOS Animation Library -->
+    <!-- AOS Animation -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <style>
@@ -29,7 +35,7 @@
             --dark-teal: #35a8a8;
             --black-bg: #000000;
             --white: #ffffff;
-            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition: all 0.3s ease-in-out;
         }
 
         * {
@@ -37,63 +43,42 @@
             padding: 0;
             box-sizing: border-box;
             font-family: 'Cairo', sans-serif;
+            -webkit-tap-highlight-color: transparent;
         }
 
         body {
             background-color: var(--white);
             color: #333;
             line-height: 1.6;
-            overflow-x: hidden;
+            overflow-x: hidden; /* منع التمرير الجانبي نهائياً */
+            width: 100%;
         }
 
-        /* --- تأثيرات حركية مخصصة --- */
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-12px); }
-            100% { transform: translateY(0px); }
-        }
-
-        @keyframes pulse-border {
-            0% { box-shadow: 0 0 0 0 rgba(64, 196, 196, 0.7); }
-            70% { box-shadow: 0 0 0 20px rgba(64, 196, 196, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(64, 196, 196, 0); }
-        }
-
-        @keyframes bg-move {
-            0% { transform: translateY(0) rotate(0deg); }
-            50% { transform: translateY(-20px) rotate(2deg); }
-            100% { transform: translateY(0) rotate(0deg); }
-        }
-
-        /* --- Header & Logo (Fixed for Mobile) --- */
+        /* --- Header & Logo (Enlarged & Fixed) --- */
         header {
-            padding: 10px 20px;
+            padding: 20px;
             display: flex;
             justify-content: flex-end; 
             align-items: center;
             width: 100%;
             position: relative;
             z-index: 100;
-            overflow: hidden; /* يمنع أي خروج للشعار عن الشاشة */
         }
 
         .logo {
             width: auto;
-            max-width: 140px; /* حجم متوازن جداً */
+            max-width: 220px; /* تكبير الشعار كما طلبت */
             height: auto;
             object-fit: contain;
             transition: var(--transition);
         }
-        
-        .logo:hover {
-            transform: scale(1.05);
-        }
 
-        /* --- Main Container --- */
+        /* --- Main Container (Responsive Resolution) --- */
         .container {
+            width: 95%; /* استخدام نسبة مئوية لضمان التناسب مع كل الشاشات */
             max-width: 850px;
             margin: 0 auto;
-            padding: 20px;
+            padding: 10px;
             text-align: center;
         }
 
@@ -101,18 +86,17 @@
         .hero-box {
             background-color: var(--main-teal);
             color: var(--black-bg);
-            padding: 30px 20px;
+            padding: clamp(20px, 5vw, 30px); /* حجم مرن حسب الشاشة */
             border-radius: 0 0 20px 20px;
             display: inline-block;
             width: 100%;
             max-width: 500px;
-            box-shadow: 0 15px 25px rgba(64, 196, 196, 0.4);
-            margin-bottom: 40px;
-            animation: pulse-border 3s infinite;
+            box-shadow: 0 10px 25px rgba(64, 196, 196, 0.3);
+            margin-bottom: 30px;
         }
 
         .hero-box h1 {
-            font-size: 2rem;
+            font-size: clamp(1.4rem, 4vw, 2rem); /* خط مرن يمنع التكبير المبالغ فيه */
             font-weight: 900;
             line-height: 1.3;
         }
@@ -122,7 +106,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            margin-bottom: 50px;
+            margin-bottom: 40px;
             gap: 20px;
         }
 
@@ -130,50 +114,35 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 25px;
+            gap: 20px;
             flex-wrap: wrap;
         }
 
         .intro-icon {
-            width: 80px;
+            width: clamp(60px, 10vw, 90px);
             height: auto;
-            filter: drop-shadow(0 8px 15px rgba(0,0,0,0.1));
         }
 
-        /* أيقونة المباني المطورة - المميزة */
         .distinguished-icon-box {
-            width: 90px;
-            height: 90px;
-            background: linear-gradient(135deg, #ffffff 0%, #f7f7f7 100%);
-            border-radius: 22px; /* تصميم مودرن بحواف منحنية */
+            width: clamp(60px, 10vw, 90px);
+            height: clamp(60px, 10vw, 90px);
+            background: #fff;
+            border-radius: 20px;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 15px 30px rgba(0,0,0,0.1), inset 0 0 10px rgba(64, 196, 196, 0.2);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
             border: 2px solid var(--main-teal);
-            animation: float 3.5s ease-in-out infinite;
             transition: var(--transition);
-            position: relative;
-            overflow: hidden;
         }
         
         .distinguished-icon-box i {
-            font-size: 2.8rem;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
             color: var(--main-teal);
-            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
-        }
-
-        .distinguished-icon-box:hover {
-            transform: scale(1.1) rotate(5deg);
-            background: var(--main-teal);
-        }
-
-        .distinguished-icon-box:hover i {
-            color: #fff;
         }
 
         .intro-text {
-            font-size: 1.4rem;
+            font-size: clamp(1.1rem, 3vw, 1.4rem);
             font-weight: 700;
             color: #000;
             max-width: 600px;
@@ -183,69 +152,72 @@
             color: var(--main-teal);
         }
 
-        /* --- Name Banner (Exact Match to Image) --- */
+        /* --- Name Banner (Premium Improvement) --- */
         .name-banner-wrapper {
             position: relative;
-            margin: 80px 0;
+            margin: 60px 0;
             display: flex;
             justify-content: center;
+            width: 100%;
         }
 
         .name-banner {
             background-color: var(--main-teal);
             color: var(--black-bg);
-            padding: 40px 30px;
-            width: 90%;
+            padding: clamp(25px, 6vw, 40px) clamp(15px, 4vw, 30px);
+            width: 95%;
             max-width: 700px;
             position: relative;
             z-index: 2;
-            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
-            animation: pulse-border 3s infinite;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            border-radius: 5px;
         }
 
         .name-banner h2 {
-            font-size: 2.5rem;
-            font-weight: 900;
-            margin-bottom: 10px;
+            font-size: clamp(1.6rem, 6vw, 2.6rem);
+            font-weight: 900; /* أقصى سمك للخط ليكون مميزاً */
+            margin-bottom: 5px;
             line-height: 1.2;
+            letter-spacing: -1px;
         }
 
         .name-banner p {
-            font-size: 1.8rem;
+            font-size: clamp(1.2rem, 4vw, 1.8rem);
             font-weight: 700;
+            opacity: 0.9;
         }
 
         .name-banner::before, .name-banner::after {
             content: '';
             position: absolute;
             top: 0;
-            width: 60px;
+            width: clamp(30px, 6vw, 60px);
             height: 100%;
             background-color: var(--black-bg);
             z-index: 1;
         }
 
         .name-banner::before { 
-            left: -30px; 
+            left: -20px; 
             transform: skewX(-20deg); 
         }
 
         .name-banner::after { 
-            right: -30px; 
+            right: -20px; 
             transform: skewX(20deg); 
         }
 
-        /* --- Services Section --- */
+        /* --- Services Section (Full Responsive) --- */
         .services-container {
             background: linear-gradient(135deg, #eefcfe 0%, #ffffff 100%);
-            padding: 35px;
+            padding: clamp(20px, 5vw, 35px);
             border-radius: 30px;
             text-align: right;
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
-            margin-bottom: 60px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* توزيع ذكي تلقائي */
+            gap: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 50px;
             border: 1px solid rgba(64, 196, 196, 0.15);
         }
 
@@ -253,27 +225,16 @@
             display: flex;
             align-items: center;
             gap: 12px;
-            font-size: 1.1rem;
+            font-size: clamp(0.95rem, 2.5vw, 1.1rem);
             font-weight: 600;
-            padding: 14px 12px;
+            padding: 12px;
             transition: var(--transition);
             border-radius: 12px;
         }
 
-        .service-item:hover {
-            transform: translateX(-10px);
-            color: var(--main-teal);
-            background-color: rgba(64, 196, 196, 0.05);
-        }
-
         .service-item i {
             color: var(--main-teal);
-            font-size: 1.4rem;
-            transition: var(--transition);
-        }
-        
-        .service-item:hover i {
-            transform: rotate(10deg) scale(1.2);
+            font-size: 1.3rem;
         }
 
         /* --- Features Section --- */
@@ -282,7 +243,7 @@
             flex-direction: column;
             gap: 20px;
             align-items: center;
-            margin-bottom: 70px;
+            margin-bottom: 60px;
         }
 
         .feature-card {
@@ -290,21 +251,16 @@
             align-items: center;
             width: 100%;
             max-width: 600px;
-            height: 80px;
+            height: clamp(70px, 10vw, 80px);
             position: relative;
-            transition: var(--transition);
-        }
-        
-        .feature-card:hover {
-            transform: scale(1.02);
         }
 
         .feature-content {
             flex: 1;
             background-color: var(--main-teal);
             color: var(--black-bg);
-            padding: 0 30px;
-            font-size: 1.6rem;
+            padding: 0 20px;
+            font-size: clamp(1.2rem, 3vw, 1.6rem);
             font-weight: 800;
             display: flex;
             align-items: center;
@@ -315,17 +271,16 @@
         }
 
         .feature-icon-box {
-            width: 110px;
+            width: 100px;
             height: 100%;
             background-color: var(--black-bg);
             display: flex;
             align-items: center;
             justify-content: center;
             color: var(--white);
-            font-size: 2.2rem;
+            font-size: 2rem;
             z-index: 1;
             border-radius: 0 10px 10px 0;
-            transition: var(--transition);
         }
 
         .feature-card:nth-child(even) { flex-direction: row-reverse; }
@@ -340,145 +295,91 @@
             border-radius: 10px 0 0 10px;
         }
 
-        /* --- Contact Footer (WhatsApp Focus) --- */
+        /* --- Contact Footer --- */
         .contact-footer {
-            margin-top: 50px;
+            margin-top: 40px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 20px;
+            gap: 15px;
             text-decoration: none;
             transition: var(--transition);
-        }
-        
-        .contact-footer:hover .wh-logo {
-            transform: scale(1.1);
         }
 
         .contact-icons-wrapper {
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 25px;
+            gap: 20px;
             background: #fff;
-            padding: 15px 35px;
+            padding: 12px 30px;
             border-radius: 100px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
             border: 2px solid var(--main-teal);
-            transition: var(--transition);
-        }
-        
-        .contact-icons-wrapper:hover {
-            box-shadow: 0 25px 45px rgba(64, 196, 196, 0.3);
-            border-color: var(--dark-teal);
         }
 
         .wh-logo {
-            width: 180px;
+            width: clamp(100px, 20vw, 160px);
             height: auto;
-            transition: transform 0.4s ease, filter 0.3s;
-            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.15));
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.1));
         }
 
         .phone-icon-box {
             background: var(--main-teal);
             color: white;
-            width: 55px;
-            height: 55px;
+            width: 45px;
+            height: 45px;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.7rem;
-            transition: var(--transition);
-            box-shadow: 0 8px 15px rgba(64, 196, 196, 0.4);
-        }
-        
-        .contact-footer:hover .phone-icon-box {
-            background: var(--dark-teal);
-            transform: rotate(15deg);
+            font-size: 1.4rem;
         }
 
         .phone-number {
-            font-size: 2.8rem;
+            font-size: clamp(1.8rem, 6vw, 2.8rem);
             font-weight: 900;
             color: var(--main-teal);
             direction: ltr;
-            letter-spacing: 2px;
-            transition: var(--transition);
-        }
-        
-        .contact-footer:hover .phone-number {
-            color: var(--dark-teal);
         }
 
-        /* --- Designer Credit Footer --- */
+        /* --- Designer Credit --- */
         .designer-credit {
-            margin-top: 60px;
+            margin-top: 50px;
             padding-bottom: 30px;
-            font-size: 0.9rem;
-            color: #777;
+            font-size: 0.85rem;
+            color: #888;
             text-align: center;
-            border-top: 1px solid #eee;
-            padding-top: 20px;
         }
 
         .designer-credit a {
             color: var(--main-teal);
             text-decoration: none;
             font-weight: 700;
-            transition: var(--transition);
         }
 
-        .designer-credit a:hover {
-            color: var(--black-bg);
-            text-shadow: 0 2px 10px rgba(64, 196, 196, 0.3);
-        }
-
-        /* --- Background Dots --- */
+        /* --- Background Decor --- */
         .bg-dots {
             position: fixed;
             top: 0; left: 0; width: 100%; height: 100%;
             z-index: -1;
             pointer-events: none;
-            opacity: 0.35;
-            animation: bg-move 12s infinite alternate ease-in-out;
+            opacity: 0.3;
         }
-        .dot-group { position: absolute; display: grid; grid-template-columns: repeat(5, 12px); gap: 8px; }
-        .dot { width: 12px; height: 12px; background-color: var(--main-teal); border-radius: 3px; transition: 0.3s; }
-        .dots-left { left: 30px; top: 30%; }
-        .dots-right { right: 30px; top: 60%; }
-        
-        .dot:hover {
-            background-color: var(--black-bg);
-            transform: scale(1.5);
-        }
+        .dot-group { position: absolute; display: grid; grid-template-columns: repeat(5, 10px); gap: 8px; }
+        .dot { width: 10px; height: 10px; background-color: var(--main-teal); border-radius: 3px; }
+        .dots-left { left: 20px; top: 30%; }
+        .dots-right { right: 20px; top: 60%; }
 
-        /* --- Responsive Mobile --- */
+        /* --- Mobile Specific Fixes (The Final Polish) --- */
         @media (max-width: 768px) {
-            header {
-                padding: 10px 15px;
-            }
-            .logo {
-                max-width: 120px; /* تصغير بسيط لضمان الظهور الكامل */
-            }
-            .services-container { grid-template-columns: 1fr; padding: 20px; }
-            .name-banner h2 { font-size: 1.8rem; }
-            .name-banner p { font-size: 1.4rem; }
-            .phone-number { font-size: 2rem; }
-            .wh-logo { width: 130px; }
-            .hero-box h1 { font-size: 1.6rem; }
-            .name-banner::before, .name-banner::after { width: 40px; }
-            .name-banner::before { left: -20px; }
-            .name-banner::after { right: -20px; }
-            .distinguished-icon-box {
-                width: 75px;
-                height: 75px;
-            }
-            .distinguished-icon-box i {
-                font-size: 2.2rem;
-            }
-            .intro-icon { width: 65px; }
+            header { padding: 15px; }
+            .logo { max-width: 170px; }
+            .container { padding: 5px; width: 92%; }
+            .name-banner::before, .name-banner::after { width: 30px; }
+            .name-banner::before { left: -15px; }
+            .name-banner::after { right: -15px; }
+            .services-container { padding: 20px; }
         }
     </style>
 </head>
@@ -501,57 +402,54 @@
 
     <div class="container">
         
-        <div class="hero-box" data-aos="zoom-in-down" data-aos-duration="1200">
+        <div class="hero-box" data-aos="zoom-in-down">
             <h1>خدمات التسجيل العيني للعقار</h1>
         </div>
 
-        <div class="intro-section" data-aos="fade-up" data-aos-delay="200">
+        <div class="intro-section" data-aos="fade-up">
             <div class="intro-icons-pack">
-                <img src="https://cdn-icons-png.flaticon.com/512/609/609036.png" alt="Icon" class="intro-icon" data-aos="zoom-in" data-aos-delay="400">
-                
-                <!-- أيقونة المباني المميزة والمطورة -->
-                <div class="distinguished-icon-box" data-aos="zoom-in" data-aos-delay="600">
+                <img src="https://cdn-icons-png.flaticon.com/512/609/609036.png" alt="Icon" class="intro-icon">
+                <div class="distinguished-icon-box">
                     <i class="fas fa-city"></i>
                 </div>
             </div>
-            <p class="intro-text" data-aos="fade-up" data-aos-delay="300">
+            <p class="intro-text">
                 نقدم لكم <span>خدمات التسجيل العيني المعتمدة</span> لضمان حفظ حقوقكم العقارية بكل موثوقية
             </p>
         </div>
 
-        <div class="name-banner-wrapper" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="name-banner-wrapper" data-aos="zoom-in">
             <div class="name-banner">
                 <h2>عبد الرحمن عادل القاسم</h2>
                 <p>مرخص معتمد</p>
             </div>
         </div>
 
-        <div class="services-container" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-item" data-aos="fade-right" data-aos-delay="100"><i class="fas fa-check-square"></i><span>نقل ملكية عقار أفراد</span></div>
-            <div class="service-item" data-aos="fade-left" data-aos-delay="200"><i class="fas fa-check-square"></i><span>نقل ملكية عقار ورثة</span></div>
-            <div class="service-item" data-aos="fade-right" data-aos-delay="300"><i class="fas fa-check-square"></i><span>نقل ملكية عقار شركات</span></div>
-            <div class="service-item" data-aos="fade-left" data-aos-delay="400"><i class="fas fa-check-square"></i><span>إضافة او فك رهن</span></div>
-            <div class="service-item" data-aos="fade-right" data-aos-delay="500"><i class="fas fa-check-square"></i><span>تعديل على بيانات العقار وكل ما يتعلق بالتسجيل العيني</span></div>
-            <div class="service-item" data-aos="fade-left" data-aos-delay="600"><i class="fas fa-check-square"></i><span>إدارة الحقوق والالتزامات (حق الانتفاع-الشفعة..الخ)</span></div>
+        <div class="services-container" data-aos="fade-up">
+            <div class="service-item"><i class="fas fa-check-square"></i><span>نقل ملكية عقار أفراد</span></div>
+            <div class="service-item"><i class="fas fa-check-square"></i><span>نقل ملكية عقار ورثة</span></div>
+            <div class="service-item"><i class="fas fa-check-square"></i><span>نقل ملكية عقار شركات</span></div>
+            <div class="service-item"><i class="fas fa-check-square"></i><span>إضافة او فك رهن</span></div>
+            <div class="service-item"><i class="fas fa-check-square"></i><span>تعديل على بيانات العقار وكل ما يتعلق بالتسجيل العيني</span></div>
+            <div class="service-item"><i class="fas fa-check-square"></i><span>إدارة الحقوق والالتزامات (حق الانتفاع-الشفعة..الخ)</span></div>
         </div>
 
         <div class="features-grid">
-            <div class="feature-card" data-aos="flip-left" data-aos-duration="1000">
+            <div class="feature-card" data-aos="flip-left">
                 <div class="feature-content">خدمة سريعة</div>
                 <div class="feature-icon-box"><i class="fas fa-stopwatch"></i></div>
             </div>
-            <div class="feature-card" data-aos="flip-right" data-aos-duration="1000" data-aos-delay="200">
+            <div class="feature-card" data-aos="flip-right" data-aos-delay="200">
                 <div class="feature-content">دقة في الإنجاز</div>
                 <div class="feature-icon-box"><i class="fas fa-award"></i></div>
             </div>
-            <div class="feature-card" data-aos="flip-left" data-aos-duration="1000" data-aos-delay="400">
+            <div class="feature-card" data-aos="flip-left" data-aos-delay="400">
                 <div class="feature-content">أسعار منافسة</div>
                 <div class="feature-icon-box"><i class="fas fa-money-bill-wave"></i></div>
             </div>
         </div>
 
-        <!-- Contact Footer redirects to WhatsApp -->
-        <a href="https://wa.me/966539170710" class="contact-footer" data-aos="zoom-in-up" data-aos-delay="300" target="_blank">
+        <a href="https://wa.me/966539170710" class="contact-footer" data-aos="zoom-in-up" target="_blank">
             <div class="contact-icons-wrapper">
                 <img src="wh.png" alt="WhatsApp" class="wh-logo" onerror="this.src='https://cdn-icons-png.flaticon.com/512/733/733585.png'">
                 <div class="phone-icon-box">
@@ -561,7 +459,6 @@
             <span class="phone-number">0539170710</span>
         </a>
 
-        <!-- Professional Designer Credit -->
         <div class="designer-credit">
             تصميم وتطوير بواسطة <a href="https://shadowdesigner.net/" target="_blank">shadowdesigner</a>
         </div>
@@ -572,9 +469,8 @@
     <script>
         AOS.init({
             duration: 1000,
-            once: false,
+            once: true,
             offset: 100,
-            easing: 'ease-in-out',
         });
     </script>
 </body>
